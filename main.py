@@ -3,6 +3,13 @@
 
 Writes a tight Bitcoin outlook with a Christmas Day 2026 price call
 to /output/entry.txt. Deterministic: the entry text is fixed in this file.
+
+Data verified 2026-12-07 (all figures in ENTRY were checked the same day):
+- Price, 24h low, 7d/30d change, daily closes: CoinGecko, ~07:00 UTC.
+- ETF flows (Dec 2-4, December to date): Farside Investors / CoinMarketCap.
+- Exchange inflows (133,000 BTC) and realized losses ($4bn): Glassnode.
+- Funding rate: OKX BTC-USDT-SWAP public API. Daily RSI 25: computed
+  from CoinGecko daily closes. Halving: April 2024, 3.125 BTC/block.
 """
 
 import os
